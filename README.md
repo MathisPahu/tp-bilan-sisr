@@ -1,4 +1,4 @@
-# TP – Bilan intermédiaire
+# <img src="images/logo-sio.png" alt="Logo SIO" height="45" align="right"> TP – Bilan intermédiaire
 
 | Mathis PAHU | SISR | SIO2 |
 | --- | --- | --- |
