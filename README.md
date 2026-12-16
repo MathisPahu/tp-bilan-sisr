@@ -40,7 +40,6 @@ Nous installons la dernière version de Docker + Docker Compose via le script of
 | Commande | Fonction |
 | --- | --- |
 | `nano install_docker.sh` | Créer le script |
-| `curl -fsSL https://get.docker.com \| sh` | Installer Docker + Compose |
 | `chmod +x install_docker.sh` | Rendre le script exécutable |
 | `./install_docker.sh` | Lancer le script |
 | `docker compose version` | Vérifier la version |
