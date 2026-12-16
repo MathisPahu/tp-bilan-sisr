@@ -26,10 +26,10 @@ Nous utilisons une VM Debian 12 → 192.168.20.185
 | `apt install -y curl nano` | Installer curl et nano |
 
 ![Adresse IP de la VM](images/01-ip-a.png)
-*Adresse IP de la VM*
+Adresse IP de la VM
 
 ![Mise à jour + installation de curl et nano](images/02-apt.png)
-*Mise à jour + installation de curl et nano*
+Mise à jour + installation de curl et nano
 
 ---
 
@@ -46,13 +46,13 @@ Nous installons la dernière version de Docker + Docker Compose via le script of
 | `docker compose version` | Vérifier la version |
 
 ![Contenu du script](images/03-script.png)
-*Contenu du script*
+Contenu du script
 
 ![Création et lancement du script](images/04-lancement-script.png)
-*Création et lancement du script*
+Création et lancement du script
 
 ![Docker Compose installé](images/05-compose-version.png)
-*Docker Compose installé*
+Docker Compose installé
 
 ---
 
@@ -110,7 +110,7 @@ services:
 ```
 
 ![Lancement et état des conteneurs](images/06-compose-up.png)
-*Lancement et état des conteneurs*
+Lancement et état des conteneurs
 
 | Service | Image | Port |
 | --- | --- | --- |
@@ -137,13 +137,13 @@ services:
 | Zabbix | http://192.168.20.185:8081 | Admin / zabbix |
 
 ![WordPress accessible sur le port 8080](images/07-wordpress.png)
-*WordPress accessible sur le port 8080*
+WordPress accessible sur le port 8080
 
 ![Zabbix accessible sur le port 8081](images/08-zabbix-login.png)
-*Zabbix accessible sur le port 8081*
+Zabbix accessible sur le port 8081
 
 ![Tableau de bord Zabbix](images/09-zabbix-dashboard.png)
-*Tableau de bord Zabbix*
+Tableau de bord Zabbix
 
 ---
 
